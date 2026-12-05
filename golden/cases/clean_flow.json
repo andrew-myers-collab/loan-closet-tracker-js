@@ -1,0 +1,23 @@
+{
+ "start": "empty",
+ "today": "2026-03-02",
+ "steps": [
+  {"argv": ["init"]},
+  {"argv": ["add", "W-001", "--category", "walker", "--note", "demo walker"]},
+  {"argv": ["add", "C-001", "--category", "wheelchair"]},
+  {"argv": ["clean", "W-001", "--list"]},
+  {"argv": ["clean", "W-001", "--done", "wipe frame and handles, wipe grips"]},
+  {"argv": ["clean", "W-001", "--done", "wipe feet and wheels,dry"]},
+  {"argv": ["inspect", "W-001", "--pass"]},
+  {"argv": ["checkout", "W-001", "--borrower", "B-017"]},
+  {"argv": ["status"]},
+  {"argv": ["return", "W-001"], "today": "2026-03-20"},
+  {"argv": ["clean", "W-001", "--done", "wipe frame and handles,wipe grips,wipe feet and wheels,dry"], "today": "2026-03-21"},
+  {"argv": ["inspect", "W-001", "--pass"], "today": "2026-03-22"},
+  {"argv": ["checkout", "W-001", "--borrower", "B-018", "--days", "14"], "today": "2026-03-23"},
+  {"argv": ["overdue"], "today": "2026-03-30"},
+  {"argv": ["status"], "today": "2026-03-30"},
+  {"argv": ["history", "W-001"], "today": "2026-03-30"},
+  {"argv": ["status", "--category", "walker"], "today": "2026-03-30"}
+ ]
+}

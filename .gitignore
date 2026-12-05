@@ -1,0 +1,5 @@
+node_modules/
+*.tmp
+*.db
+loancloset.json
+.DS_Store

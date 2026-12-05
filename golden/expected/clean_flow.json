@@ -1,0 +1,173 @@
+[
+ {
+  "argv": [
+   "init"
+  ],
+  "code": 0,
+  "stdout": "Closet file ready: t.db\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "add",
+   "W-001",
+   "--category",
+   "walker",
+   "--note",
+   "demo walker"
+  ],
+  "code": 0,
+  "stdout": "Added W-001 (walker). It needs cleaning and inspection before it can go out.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "add",
+   "C-001",
+   "--category",
+   "wheelchair"
+  ],
+  "code": 0,
+  "stdout": "Added C-001 (wheelchair). It needs cleaning and inspection before it can go out.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001",
+   "--list"
+  ],
+  "code": 0,
+  "stdout": "[ ] wipe frame and handles\n[ ] wipe grips\n[ ] wipe feet and wheels\n[ ] dry\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001",
+   "--done",
+   "wipe frame and handles, wipe grips"
+  ],
+  "code": 0,
+  "stdout": "Recorded 2 new steps. 2 of 4 steps done.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001",
+   "--done",
+   "wipe feet and wheels,dry"
+  ],
+  "code": 0,
+  "stdout": "Recorded 2 new steps. 4 of 4 steps done.\nAll cleaning steps are done. W-001 now needs inspection.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001",
+   "--pass"
+  ],
+  "code": 0,
+  "stdout": "W-001 passed inspection and is ready to lend.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "W-001",
+   "--borrower",
+   "B-017"
+  ],
+  "code": 0,
+  "stdout": "W-001 is lent to B-017, due May 01.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 02, 2026\nwalker: 1 on loan\nwheelchair: 1 waiting for cleaning\nOverdue: none.\nWaiting for cleaning: C-001 (0 of 5 steps done).\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "return",
+   "W-001"
+  ],
+  "code": 0,
+  "stdout": "W-001 is back. It now needs cleaning.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001",
+   "--done",
+   "wipe frame and handles,wipe grips,wipe feet and wheels,dry"
+  ],
+  "code": 0,
+  "stdout": "Recorded 4 new steps. 4 of 4 steps done.\nAll cleaning steps are done. W-001 now needs inspection.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001",
+   "--pass"
+  ],
+  "code": 0,
+  "stdout": "W-001 passed inspection and is ready to lend.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "W-001",
+   "--borrower",
+   "B-018",
+   "--days",
+   "14"
+  ],
+  "code": 0,
+  "stdout": "W-001 is lent to B-018, due Apr 06.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 0,
+  "stdout": "Nothing is overdue.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 30, 2026\nwalker: 1 on loan\nwheelchair: 1 waiting for cleaning\nOverdue: none.\nWaiting for cleaning: C-001 (0 of 5 steps done).\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "history",
+   "W-001"
+  ],
+  "code": 0,
+  "stdout": "Mar 02: added to the closet as walker\nMar 02: all cleaning steps done\nMar 02: inspection passed\nMar 02: lent to B-017, due May 01\nMar 20: returned by B-017\nMar 21: all cleaning steps done\nMar 22: inspection passed\nMar 23: lent to B-018, due Apr 06\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status",
+   "--category",
+   "walker"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 30, 2026\nwalker: 1 on loan\nOverdue: none.\n",
+  "stderr": ""
+ }
+]

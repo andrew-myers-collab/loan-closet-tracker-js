@@ -1,0 +1,218 @@
+[
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "There is no closet file named t.db. Run 'loancloset init' first.\n"
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "There is no closet file named t.db. Run 'loancloset init' first.\n"
+ },
+ {
+  "argv": [
+   "init"
+  ],
+  "code": 0,
+  "stdout": "Closet file ready: t.db\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "add",
+   "W-001",
+   "--category",
+   "walker"
+  ],
+  "code": 0,
+  "stdout": "Added W-001 (walker). It needs cleaning and inspection before it can go out.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status",
+   "--db",
+   "missing.db"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "There is no closet file named missing.db. Run 'loancloset init' first.\n"
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "bogus"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "add",
+   "W-009"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "add",
+   "W-009",
+   "--category",
+   "sofa"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "'sofa' is not a known category. Known: walker, wheelchair, shower chair, crutches, commode. (CLO004)\n"
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001",
+   "--fail"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "A failed inspection needs --reason TEXT.\n"
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001",
+   "--fail",
+   "--reason",
+   "   "
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "A failed inspection needs --reason TEXT.\n"
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001",
+   "--pass",
+   "--fail",
+   "--reason",
+   "x"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "W-001",
+   "--borrower",
+   "B-017",
+   "--days",
+   "0"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "W-001",
+   "--borrower",
+   "B-017",
+   "--days",
+   "x"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "return",
+   "W-001",
+   "--condition",
+   "broken"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001",
+   "--list",
+   "--done",
+   "dry"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "repair",
+   "W-001"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "retire",
+   "W-001"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "export"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "status",
+   "--nope"
+  ],
+  "code": 2,
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "history"
+  ],
+  "code": 2,
+  "stdout": ""
+ }
+]

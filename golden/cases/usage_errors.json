@@ -1,0 +1,30 @@
+{
+ "start": "empty",
+ "today": "2026-03-02",
+ "steps": [
+  {"argv": ["status"]},
+  {"argv": ["overdue"]},
+  {"argv": ["init"]},
+  {"argv": ["add", "W-001", "--category", "walker"]},
+  {"argv": ["status", "--db", "missing.db"]},
+  {"argv": ["status"], "today": "yesterday", "stderr": false},
+  {"argv": ["bogus"], "stderr": false},
+  {"argv": [], "stderr": false},
+  {"argv": ["add", "W-009"], "stderr": false},
+  {"argv": ["add", "W-009", "--category", "sofa"]},
+  {"argv": ["inspect", "W-001", "--fail"]},
+  {"argv": ["inspect", "W-001", "--fail", "--reason", "   "]},
+  {"argv": ["inspect", "W-001"], "stderr": false},
+  {"argv": ["inspect", "W-001", "--pass", "--fail", "--reason", "x"], "stderr": false},
+  {"argv": ["checkout", "W-001", "--borrower", "B-017", "--days", "0"], "stderr": false},
+  {"argv": ["checkout", "W-001", "--borrower", "B-017", "--days", "x"], "stderr": false},
+  {"argv": ["return", "W-001", "--condition", "broken"], "stderr": false},
+  {"argv": ["clean", "W-001"], "stderr": false},
+  {"argv": ["clean", "W-001", "--list", "--done", "dry"], "stderr": false},
+  {"argv": ["repair", "W-001"], "stderr": false},
+  {"argv": ["retire", "W-001"], "stderr": false},
+  {"argv": ["export"], "stderr": false},
+  {"argv": ["status", "--nope"], "stderr": false},
+  {"argv": ["history"], "stderr": false}
+ ]
+}

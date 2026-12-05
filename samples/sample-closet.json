@@ -1,0 +1,3126 @@
+{
+ "items": [
+  {
+   "item_id": "W-001",
+   "category": "walker",
+   "note": "",
+   "state": "ready"
+  },
+  {
+   "item_id": "W-002",
+   "category": "walker",
+   "note": "",
+   "state": "needs_cleaning"
+  },
+  {
+   "item_id": "W-003",
+   "category": "walker",
+   "note": "",
+   "state": "ready"
+  },
+  {
+   "item_id": "W-004",
+   "category": "walker",
+   "note": "",
+   "state": "on_loan"
+  },
+  {
+   "item_id": "W-005",
+   "category": "walker",
+   "note": "",
+   "state": "ready"
+  },
+  {
+   "item_id": "W-009",
+   "category": "walker",
+   "note": "",
+   "state": "on_loan"
+  },
+  {
+   "item_id": "C-001",
+   "category": "wheelchair",
+   "note": "",
+   "state": "ready"
+  },
+  {
+   "item_id": "C-002",
+   "category": "wheelchair",
+   "note": "",
+   "state": "on_loan"
+  },
+  {
+   "item_id": "C-003",
+   "category": "wheelchair",
+   "note": "",
+   "state": "needs_inspection"
+  },
+  {
+   "item_id": "S-001",
+   "category": "shower chair",
+   "note": "",
+   "state": "ready"
+  },
+  {
+   "item_id": "S-002",
+   "category": "shower chair",
+   "note": "",
+   "state": "needs_repair"
+  },
+  {
+   "item_id": "K-001",
+   "category": "crutches",
+   "note": "",
+   "state": "ready"
+  },
+  {
+   "item_id": "K-002",
+   "category": "crutches",
+   "note": "",
+   "state": "retired"
+  },
+  {
+   "item_id": "M-001",
+   "category": "commode",
+   "note": "",
+   "state": "ready"
+  }
+ ],
+ "loans": [
+  {
+   "loan_id": 1,
+   "item_id": "W-001",
+   "borrower": "B-001",
+   "out_date": "2025-12-05",
+   "due_date": "2026-02-03",
+   "back_date": "2025-12-30"
+  },
+  {
+   "loan_id": 2,
+   "item_id": "W-003",
+   "borrower": "B-002",
+   "out_date": "2025-12-10",
+   "due_date": "2026-02-08",
+   "back_date": "2026-01-20"
+  },
+  {
+   "loan_id": 3,
+   "item_id": "W-005",
+   "borrower": "B-003",
+   "out_date": "2025-12-12",
+   "due_date": "2026-02-10",
+   "back_date": "2026-02-01"
+  },
+  {
+   "loan_id": 4,
+   "item_id": "C-001",
+   "borrower": "B-004",
+   "out_date": "2025-12-15",
+   "due_date": "2026-02-13",
+   "back_date": "2026-01-25"
+  },
+  {
+   "loan_id": 5,
+   "item_id": "S-001",
+   "borrower": "B-005",
+   "out_date": "2026-01-05",
+   "due_date": "2026-03-06",
+   "back_date": "2026-02-10"
+  },
+  {
+   "loan_id": 6,
+   "item_id": "K-001",
+   "borrower": "B-006",
+   "out_date": "2026-01-08",
+   "due_date": "2026-03-09",
+   "back_date": "2026-03-01"
+  },
+  {
+   "loan_id": 7,
+   "item_id": "W-001",
+   "borrower": "B-007",
+   "out_date": "2026-01-12",
+   "due_date": "2026-03-13",
+   "back_date": "2026-03-05"
+  },
+  {
+   "loan_id": 8,
+   "item_id": "W-003",
+   "borrower": "B-008",
+   "out_date": "2026-02-01",
+   "due_date": "2026-04-02",
+   "back_date": "2026-03-20"
+  },
+  {
+   "loan_id": 9,
+   "item_id": "C-001",
+   "borrower": "B-009",
+   "out_date": "2026-02-10",
+   "due_date": "2026-04-11",
+   "back_date": "2026-04-01"
+  },
+  {
+   "loan_id": 10,
+   "item_id": "S-001",
+   "borrower": "B-010",
+   "out_date": "2026-02-15",
+   "due_date": "2026-04-16",
+   "back_date": "2026-04-10"
+  },
+  {
+   "loan_id": 11,
+   "item_id": "W-004",
+   "borrower": "B-017",
+   "out_date": "2026-02-16",
+   "due_date": "2026-04-17",
+   "back_date": null
+  },
+  {
+   "loan_id": 12,
+   "item_id": "W-005",
+   "borrower": "B-012",
+   "out_date": "2026-03-01",
+   "due_date": "2026-04-30",
+   "back_date": "2026-04-25"
+  },
+  {
+   "loan_id": 13,
+   "item_id": "K-001",
+   "borrower": "B-011",
+   "out_date": "2026-03-05",
+   "due_date": "2026-05-04",
+   "back_date": "2026-04-20"
+  },
+  {
+   "loan_id": 14,
+   "item_id": "M-001",
+   "borrower": "B-013",
+   "out_date": "2026-03-10",
+   "due_date": "2026-05-09",
+   "back_date": "2026-04-05"
+  },
+  {
+   "loan_id": 15,
+   "item_id": "K-002",
+   "borrower": "B-014",
+   "out_date": "2026-03-12",
+   "due_date": "2026-05-11",
+   "back_date": "2026-04-15"
+  },
+  {
+   "loan_id": 16,
+   "item_id": "W-009",
+   "borrower": "B-022",
+   "out_date": "2026-03-23",
+   "due_date": "2026-05-22",
+   "back_date": null
+  },
+  {
+   "loan_id": 17,
+   "item_id": "S-002",
+   "borrower": "B-015",
+   "out_date": "2026-04-02",
+   "due_date": "2026-06-01",
+   "back_date": "2026-05-10"
+  },
+  {
+   "loan_id": 18,
+   "item_id": "C-003",
+   "borrower": "B-016",
+   "out_date": "2026-04-15",
+   "due_date": "2026-06-14",
+   "back_date": "2026-05-25"
+  },
+  {
+   "loan_id": 19,
+   "item_id": "W-002",
+   "borrower": "B-018",
+   "out_date": "2026-04-20",
+   "due_date": "2026-06-19",
+   "back_date": "2026-05-30"
+  },
+  {
+   "loan_id": 20,
+   "item_id": "C-002",
+   "borrower": "B-019",
+   "out_date": "2026-05-20",
+   "due_date": "2026-07-19",
+   "back_date": null
+  }
+ ],
+ "steps": [
+  {
+   "step_id": 1,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 2,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 3,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 4,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 5,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 6,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 7,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 8,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 9,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 10,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 11,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 12,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 13,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 14,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 15,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 16,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 17,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 18,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 19,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 20,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 21,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 22,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 23,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 24,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 25,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and armrests",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 26,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 27,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe wheels and push handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 28,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe footrests",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 29,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 30,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and armrests",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 31,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 32,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe wheels and push handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 33,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe footrests",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 34,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 35,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and armrests",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 36,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 37,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe wheels and push handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 38,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe footrests",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 39,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 40,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 41,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe legs and feet",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 42,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 43,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 44,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 45,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe legs and feet",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 46,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe handles",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 47,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 48,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe shafts",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 49,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips and pads",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 50,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe tips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 51,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 52,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe shafts",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 53,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe grips and pads",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 54,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe tips",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 55,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 56,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe frame and arms",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 57,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe seat and lid",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 58,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe bucket holder",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 59,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "wipe feet",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 60,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-02"
+  },
+  {
+   "step_id": 61,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 62,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 63,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 64,
+   "item_id": "W-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 65,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 66,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 67,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 68,
+   "item_id": "W-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 69,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 70,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 71,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 72,
+   "item_id": "W-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 73,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 74,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 75,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 76,
+   "item_id": "W-004",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 77,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 78,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 79,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 80,
+   "item_id": "W-005",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 81,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 82,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 83,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 84,
+   "item_id": "W-009",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 85,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "brakes hold",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 86,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tires keep their shape",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 87,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "seat and back are not torn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 88,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "footrests fold and lock",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 89,
+   "item_id": "C-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 90,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "brakes hold",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 91,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tires keep their shape",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 92,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "seat and back are not torn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 93,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "footrests fold and lock",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 94,
+   "item_id": "C-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 95,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "brakes hold",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 96,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tires keep their shape",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 97,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "seat and back are not torn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 98,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "footrests fold and lock",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 99,
+   "item_id": "C-003",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 100,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 101,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "rubber feet are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 102,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "seat and back are firm",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 103,
+   "item_id": "S-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or rust",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 104,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 105,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "rubber feet are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 106,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "seat and back are firm",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 107,
+   "item_id": "S-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or rust",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 108,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "height pins lock",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 109,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 110,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 111,
+   "item_id": "K-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "pads are firm",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 112,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "height pins lock",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 113,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 114,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 115,
+   "item_id": "K-002",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "pads are firm",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 116,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "legs lock",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 117,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "seat is firm",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 118,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "arms are firm",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 119,
+   "item_id": "M-001",
+   "loan_id": null,
+   "kind": "inspect",
+   "name": "no cracks or rust",
+   "done_date": "2025-12-03"
+  },
+  {
+   "step_id": 120,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2025-12-31"
+  },
+  {
+   "step_id": 121,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2025-12-31"
+  },
+  {
+   "step_id": 122,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2025-12-31"
+  },
+  {
+   "step_id": 123,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2025-12-31"
+  },
+  {
+   "step_id": 124,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-01-01"
+  },
+  {
+   "step_id": 125,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-01-01"
+  },
+  {
+   "step_id": 126,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-01-01"
+  },
+  {
+   "step_id": 127,
+   "item_id": "W-001",
+   "loan_id": 1,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2026-01-01"
+  },
+  {
+   "step_id": 128,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2026-01-21"
+  },
+  {
+   "step_id": 129,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2026-01-21"
+  },
+  {
+   "step_id": 130,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2026-01-21"
+  },
+  {
+   "step_id": 131,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-01-21"
+  },
+  {
+   "step_id": 132,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-01-22"
+  },
+  {
+   "step_id": 133,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-01-22"
+  },
+  {
+   "step_id": 134,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-01-22"
+  },
+  {
+   "step_id": 135,
+   "item_id": "W-003",
+   "loan_id": 2,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2026-01-22"
+  },
+  {
+   "step_id": 136,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "clean",
+   "name": "wipe frame and armrests",
+   "done_date": "2026-01-26"
+  },
+  {
+   "step_id": 137,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2026-01-26"
+  },
+  {
+   "step_id": 138,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "clean",
+   "name": "wipe wheels and push handles",
+   "done_date": "2026-01-26"
+  },
+  {
+   "step_id": 139,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "clean",
+   "name": "wipe footrests",
+   "done_date": "2026-01-26"
+  },
+  {
+   "step_id": 140,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-01-26"
+  },
+  {
+   "step_id": 141,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "inspect",
+   "name": "brakes hold",
+   "done_date": "2026-01-27"
+  },
+  {
+   "step_id": 142,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "inspect",
+   "name": "tires keep their shape",
+   "done_date": "2026-01-27"
+  },
+  {
+   "step_id": 143,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "inspect",
+   "name": "seat and back are not torn",
+   "done_date": "2026-01-27"
+  },
+  {
+   "step_id": 144,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "inspect",
+   "name": "footrests fold and lock",
+   "done_date": "2026-01-27"
+  },
+  {
+   "step_id": 145,
+   "item_id": "C-001",
+   "loan_id": 4,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-01-27"
+  },
+  {
+   "step_id": 146,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2026-02-02"
+  },
+  {
+   "step_id": 147,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2026-02-02"
+  },
+  {
+   "step_id": 148,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2026-02-02"
+  },
+  {
+   "step_id": 149,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-02-02"
+  },
+  {
+   "step_id": 150,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-02-03"
+  },
+  {
+   "step_id": 151,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-02-03"
+  },
+  {
+   "step_id": 152,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-02-03"
+  },
+  {
+   "step_id": 153,
+   "item_id": "W-005",
+   "loan_id": 3,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2026-02-03"
+  },
+  {
+   "step_id": 154,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2026-02-11"
+  },
+  {
+   "step_id": 155,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "clean",
+   "name": "wipe legs and feet",
+   "done_date": "2026-02-11"
+  },
+  {
+   "step_id": 156,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "clean",
+   "name": "wipe handles",
+   "done_date": "2026-02-11"
+  },
+  {
+   "step_id": 157,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-02-11"
+  },
+  {
+   "step_id": 158,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-02-12"
+  },
+  {
+   "step_id": 159,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "inspect",
+   "name": "rubber feet are not worn",
+   "done_date": "2026-02-12"
+  },
+  {
+   "step_id": 160,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "inspect",
+   "name": "seat and back are firm",
+   "done_date": "2026-02-12"
+  },
+  {
+   "step_id": 161,
+   "item_id": "S-001",
+   "loan_id": 5,
+   "kind": "inspect",
+   "name": "no cracks or rust",
+   "done_date": "2026-02-12"
+  },
+  {
+   "step_id": 162,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "clean",
+   "name": "wipe shafts",
+   "done_date": "2026-03-02"
+  },
+  {
+   "step_id": 163,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "clean",
+   "name": "wipe grips and pads",
+   "done_date": "2026-03-02"
+  },
+  {
+   "step_id": 164,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "clean",
+   "name": "wipe tips",
+   "done_date": "2026-03-02"
+  },
+  {
+   "step_id": 165,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-03-02"
+  },
+  {
+   "step_id": 166,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "inspect",
+   "name": "height pins lock",
+   "done_date": "2026-03-03"
+  },
+  {
+   "step_id": 167,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-03-03"
+  },
+  {
+   "step_id": 168,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-03-03"
+  },
+  {
+   "step_id": 169,
+   "item_id": "K-001",
+   "loan_id": 6,
+   "kind": "inspect",
+   "name": "pads are firm",
+   "done_date": "2026-03-03"
+  },
+  {
+   "step_id": 170,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2026-03-06"
+  },
+  {
+   "step_id": 171,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2026-03-06"
+  },
+  {
+   "step_id": 172,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2026-03-06"
+  },
+  {
+   "step_id": 173,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-03-06"
+  },
+  {
+   "step_id": 174,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-03-07"
+  },
+  {
+   "step_id": 175,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-03-07"
+  },
+  {
+   "step_id": 176,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-03-07"
+  },
+  {
+   "step_id": 177,
+   "item_id": "W-001",
+   "loan_id": 7,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2026-03-07"
+  },
+  {
+   "step_id": 178,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2026-03-21"
+  },
+  {
+   "step_id": 179,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2026-03-21"
+  },
+  {
+   "step_id": 180,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2026-03-21"
+  },
+  {
+   "step_id": 181,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-03-21"
+  },
+  {
+   "step_id": 182,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-03-22"
+  },
+  {
+   "step_id": 183,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-03-22"
+  },
+  {
+   "step_id": 184,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-03-22"
+  },
+  {
+   "step_id": 185,
+   "item_id": "W-003",
+   "loan_id": 8,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2026-03-22"
+  },
+  {
+   "step_id": 186,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "clean",
+   "name": "wipe frame and armrests",
+   "done_date": "2026-04-02"
+  },
+  {
+   "step_id": 187,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2026-04-02"
+  },
+  {
+   "step_id": 188,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "clean",
+   "name": "wipe wheels and push handles",
+   "done_date": "2026-04-02"
+  },
+  {
+   "step_id": 189,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "clean",
+   "name": "wipe footrests",
+   "done_date": "2026-04-02"
+  },
+  {
+   "step_id": 190,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-04-02"
+  },
+  {
+   "step_id": 191,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "inspect",
+   "name": "brakes hold",
+   "done_date": "2026-04-03"
+  },
+  {
+   "step_id": 192,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "inspect",
+   "name": "tires keep their shape",
+   "done_date": "2026-04-03"
+  },
+  {
+   "step_id": 193,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "inspect",
+   "name": "seat and back are not torn",
+   "done_date": "2026-04-03"
+  },
+  {
+   "step_id": 194,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "inspect",
+   "name": "footrests fold and lock",
+   "done_date": "2026-04-03"
+  },
+  {
+   "step_id": 195,
+   "item_id": "C-001",
+   "loan_id": 9,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-04-03"
+  },
+  {
+   "step_id": 196,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "clean",
+   "name": "wipe frame and arms",
+   "done_date": "2026-04-09"
+  },
+  {
+   "step_id": 197,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "clean",
+   "name": "wipe seat and lid",
+   "done_date": "2026-04-09"
+  },
+  {
+   "step_id": 198,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "clean",
+   "name": "wipe bucket holder",
+   "done_date": "2026-04-09"
+  },
+  {
+   "step_id": 199,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "clean",
+   "name": "wipe feet",
+   "done_date": "2026-04-09"
+  },
+  {
+   "step_id": 200,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-04-09"
+  },
+  {
+   "step_id": 201,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "inspect",
+   "name": "legs lock",
+   "done_date": "2026-04-10"
+  },
+  {
+   "step_id": 202,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "inspect",
+   "name": "seat is firm",
+   "done_date": "2026-04-10"
+  },
+  {
+   "step_id": 203,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "inspect",
+   "name": "arms are firm",
+   "done_date": "2026-04-10"
+  },
+  {
+   "step_id": 204,
+   "item_id": "M-001",
+   "loan_id": 14,
+   "kind": "inspect",
+   "name": "no cracks or rust",
+   "done_date": "2026-04-10"
+  },
+  {
+   "step_id": 205,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2026-04-11"
+  },
+  {
+   "step_id": 206,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "clean",
+   "name": "wipe legs and feet",
+   "done_date": "2026-04-11"
+  },
+  {
+   "step_id": 207,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "clean",
+   "name": "wipe handles",
+   "done_date": "2026-04-11"
+  },
+  {
+   "step_id": 208,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-04-11"
+  },
+  {
+   "step_id": 209,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-04-12"
+  },
+  {
+   "step_id": 210,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "inspect",
+   "name": "rubber feet are not worn",
+   "done_date": "2026-04-12"
+  },
+  {
+   "step_id": 211,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "inspect",
+   "name": "seat and back are firm",
+   "done_date": "2026-04-12"
+  },
+  {
+   "step_id": 212,
+   "item_id": "S-001",
+   "loan_id": 10,
+   "kind": "inspect",
+   "name": "no cracks or rust",
+   "done_date": "2026-04-12"
+  },
+  {
+   "step_id": 213,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "clean",
+   "name": "wipe shafts",
+   "done_date": "2026-04-16"
+  },
+  {
+   "step_id": 214,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "clean",
+   "name": "wipe grips and pads",
+   "done_date": "2026-04-16"
+  },
+  {
+   "step_id": 215,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "clean",
+   "name": "wipe tips",
+   "done_date": "2026-04-16"
+  },
+  {
+   "step_id": 216,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-04-16"
+  },
+  {
+   "step_id": 217,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "inspect",
+   "name": "height pins lock",
+   "done_date": "2026-04-17"
+  },
+  {
+   "step_id": 218,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-04-17"
+  },
+  {
+   "step_id": 219,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-04-17"
+  },
+  {
+   "step_id": 220,
+   "item_id": "K-002",
+   "loan_id": 15,
+   "kind": "inspect",
+   "name": "pads are firm",
+   "done_date": "2026-04-17"
+  },
+  {
+   "step_id": 221,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "clean",
+   "name": "wipe shafts",
+   "done_date": "2026-04-21"
+  },
+  {
+   "step_id": 222,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "clean",
+   "name": "wipe grips and pads",
+   "done_date": "2026-04-21"
+  },
+  {
+   "step_id": 223,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "clean",
+   "name": "wipe tips",
+   "done_date": "2026-04-21"
+  },
+  {
+   "step_id": 224,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-04-21"
+  },
+  {
+   "step_id": 225,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "inspect",
+   "name": "height pins lock",
+   "done_date": "2026-04-22"
+  },
+  {
+   "step_id": 226,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-04-22"
+  },
+  {
+   "step_id": 227,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-04-22"
+  },
+  {
+   "step_id": 228,
+   "item_id": "K-001",
+   "loan_id": 13,
+   "kind": "inspect",
+   "name": "pads are firm",
+   "done_date": "2026-04-22"
+  },
+  {
+   "step_id": 229,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2026-04-26"
+  },
+  {
+   "step_id": 230,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2026-04-26"
+  },
+  {
+   "step_id": 231,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "clean",
+   "name": "wipe feet and wheels",
+   "done_date": "2026-04-26"
+  },
+  {
+   "step_id": 232,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-04-26"
+  },
+  {
+   "step_id": 233,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "inspect",
+   "name": "legs lock at every height",
+   "done_date": "2026-04-27"
+  },
+  {
+   "step_id": 234,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "inspect",
+   "name": "tips are not worn",
+   "done_date": "2026-04-27"
+  },
+  {
+   "step_id": 235,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "inspect",
+   "name": "no cracks or bends",
+   "done_date": "2026-04-27"
+  },
+  {
+   "step_id": 236,
+   "item_id": "W-005",
+   "loan_id": 12,
+   "kind": "inspect",
+   "name": "wheels turn",
+   "done_date": "2026-04-27"
+  },
+  {
+   "step_id": 237,
+   "item_id": "S-002",
+   "loan_id": 17,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2026-05-11"
+  },
+  {
+   "step_id": 238,
+   "item_id": "S-002",
+   "loan_id": 17,
+   "kind": "clean",
+   "name": "wipe legs and feet",
+   "done_date": "2026-05-11"
+  },
+  {
+   "step_id": 239,
+   "item_id": "S-002",
+   "loan_id": 17,
+   "kind": "clean",
+   "name": "wipe handles",
+   "done_date": "2026-05-11"
+  },
+  {
+   "step_id": 240,
+   "item_id": "S-002",
+   "loan_id": 17,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-05-11"
+  },
+  {
+   "step_id": 241,
+   "item_id": "C-003",
+   "loan_id": 18,
+   "kind": "clean",
+   "name": "wipe frame and armrests",
+   "done_date": "2026-05-26"
+  },
+  {
+   "step_id": 242,
+   "item_id": "C-003",
+   "loan_id": 18,
+   "kind": "clean",
+   "name": "wipe seat and back",
+   "done_date": "2026-05-26"
+  },
+  {
+   "step_id": 243,
+   "item_id": "C-003",
+   "loan_id": 18,
+   "kind": "clean",
+   "name": "wipe wheels and push handles",
+   "done_date": "2026-05-26"
+  },
+  {
+   "step_id": 244,
+   "item_id": "C-003",
+   "loan_id": 18,
+   "kind": "clean",
+   "name": "wipe footrests",
+   "done_date": "2026-05-26"
+  },
+  {
+   "step_id": 245,
+   "item_id": "C-003",
+   "loan_id": 18,
+   "kind": "clean",
+   "name": "dry",
+   "done_date": "2026-05-26"
+  },
+  {
+   "step_id": 246,
+   "item_id": "W-002",
+   "loan_id": 19,
+   "kind": "clean",
+   "name": "wipe frame and handles",
+   "done_date": "2026-05-31"
+  },
+  {
+   "step_id": 247,
+   "item_id": "W-002",
+   "loan_id": 19,
+   "kind": "clean",
+   "name": "wipe grips",
+   "done_date": "2026-05-31"
+  }
+ ],
+ "events": [
+  {
+   "event_id": 1,
+   "ts": "2025-12-01",
+   "item_id": "W-001",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as walker"
+  },
+  {
+   "event_id": 2,
+   "ts": "2025-12-01",
+   "item_id": "W-002",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as walker"
+  },
+  {
+   "event_id": 3,
+   "ts": "2025-12-01",
+   "item_id": "W-003",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as walker"
+  },
+  {
+   "event_id": 4,
+   "ts": "2025-12-01",
+   "item_id": "W-004",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as walker"
+  },
+  {
+   "event_id": 5,
+   "ts": "2025-12-01",
+   "item_id": "W-005",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as walker"
+  },
+  {
+   "event_id": 6,
+   "ts": "2025-12-01",
+   "item_id": "W-009",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as walker"
+  },
+  {
+   "event_id": 7,
+   "ts": "2025-12-01",
+   "item_id": "C-001",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as wheelchair"
+  },
+  {
+   "event_id": 8,
+   "ts": "2025-12-01",
+   "item_id": "C-002",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as wheelchair"
+  },
+  {
+   "event_id": 9,
+   "ts": "2025-12-01",
+   "item_id": "C-003",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as wheelchair"
+  },
+  {
+   "event_id": 10,
+   "ts": "2025-12-01",
+   "item_id": "S-001",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as shower chair"
+  },
+  {
+   "event_id": 11,
+   "ts": "2025-12-01",
+   "item_id": "S-002",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as shower chair"
+  },
+  {
+   "event_id": 12,
+   "ts": "2025-12-01",
+   "item_id": "K-001",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as crutches"
+  },
+  {
+   "event_id": 13,
+   "ts": "2025-12-01",
+   "item_id": "K-002",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as crutches"
+  },
+  {
+   "event_id": 14,
+   "ts": "2025-12-01",
+   "item_id": "M-001",
+   "from_state": null,
+   "to_state": "needs_cleaning",
+   "detail": "added to the closet as commode"
+  },
+  {
+   "event_id": 15,
+   "ts": "2025-12-02",
+   "item_id": "W-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 16,
+   "ts": "2025-12-02",
+   "item_id": "W-002",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 17,
+   "ts": "2025-12-02",
+   "item_id": "W-003",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 18,
+   "ts": "2025-12-02",
+   "item_id": "W-004",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 19,
+   "ts": "2025-12-02",
+   "item_id": "W-005",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 20,
+   "ts": "2025-12-02",
+   "item_id": "W-009",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 21,
+   "ts": "2025-12-02",
+   "item_id": "C-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 22,
+   "ts": "2025-12-02",
+   "item_id": "C-002",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 23,
+   "ts": "2025-12-02",
+   "item_id": "C-003",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 24,
+   "ts": "2025-12-02",
+   "item_id": "S-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 25,
+   "ts": "2025-12-02",
+   "item_id": "S-002",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 26,
+   "ts": "2025-12-02",
+   "item_id": "K-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 27,
+   "ts": "2025-12-02",
+   "item_id": "K-002",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 28,
+   "ts": "2025-12-02",
+   "item_id": "M-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 29,
+   "ts": "2025-12-03",
+   "item_id": "W-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 30,
+   "ts": "2025-12-03",
+   "item_id": "W-002",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 31,
+   "ts": "2025-12-03",
+   "item_id": "W-003",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 32,
+   "ts": "2025-12-03",
+   "item_id": "W-004",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 33,
+   "ts": "2025-12-03",
+   "item_id": "W-005",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 34,
+   "ts": "2025-12-03",
+   "item_id": "W-009",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 35,
+   "ts": "2025-12-03",
+   "item_id": "C-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 36,
+   "ts": "2025-12-03",
+   "item_id": "C-002",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 37,
+   "ts": "2025-12-03",
+   "item_id": "C-003",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 38,
+   "ts": "2025-12-03",
+   "item_id": "S-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 39,
+   "ts": "2025-12-03",
+   "item_id": "S-002",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 40,
+   "ts": "2025-12-03",
+   "item_id": "K-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 41,
+   "ts": "2025-12-03",
+   "item_id": "K-002",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 42,
+   "ts": "2025-12-03",
+   "item_id": "M-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 43,
+   "ts": "2025-12-05",
+   "item_id": "W-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-001, due Feb 03"
+  },
+  {
+   "event_id": 44,
+   "ts": "2025-12-10",
+   "item_id": "W-003",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-002, due Feb 08"
+  },
+  {
+   "event_id": 45,
+   "ts": "2025-12-12",
+   "item_id": "W-005",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-003, due Feb 10"
+  },
+  {
+   "event_id": 46,
+   "ts": "2025-12-15",
+   "item_id": "C-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-004, due Feb 13"
+  },
+  {
+   "event_id": 47,
+   "ts": "2025-12-30",
+   "item_id": "W-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-001"
+  },
+  {
+   "event_id": 48,
+   "ts": "2025-12-31",
+   "item_id": "W-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 49,
+   "ts": "2026-01-01",
+   "item_id": "W-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 50,
+   "ts": "2026-01-05",
+   "item_id": "S-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-005, due Mar 06"
+  },
+  {
+   "event_id": 51,
+   "ts": "2026-01-08",
+   "item_id": "K-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-006, due Mar 09"
+  },
+  {
+   "event_id": 52,
+   "ts": "2026-01-12",
+   "item_id": "W-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-007, due Mar 13"
+  },
+  {
+   "event_id": 53,
+   "ts": "2026-01-20",
+   "item_id": "W-003",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-002"
+  },
+  {
+   "event_id": 54,
+   "ts": "2026-01-21",
+   "item_id": "W-003",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 55,
+   "ts": "2026-01-22",
+   "item_id": "W-003",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 56,
+   "ts": "2026-01-25",
+   "item_id": "C-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-004"
+  },
+  {
+   "event_id": 57,
+   "ts": "2026-01-26",
+   "item_id": "C-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 58,
+   "ts": "2026-01-27",
+   "item_id": "C-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 59,
+   "ts": "2026-02-01",
+   "item_id": "W-005",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-003"
+  },
+  {
+   "event_id": 60,
+   "ts": "2026-02-01",
+   "item_id": "W-003",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-008, due Apr 02"
+  },
+  {
+   "event_id": 61,
+   "ts": "2026-02-02",
+   "item_id": "W-005",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 62,
+   "ts": "2026-02-03",
+   "item_id": "W-005",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 63,
+   "ts": "2026-02-10",
+   "item_id": "S-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-005"
+  },
+  {
+   "event_id": 64,
+   "ts": "2026-02-10",
+   "item_id": "C-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-009, due Apr 11"
+  },
+  {
+   "event_id": 65,
+   "ts": "2026-02-11",
+   "item_id": "S-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 66,
+   "ts": "2026-02-12",
+   "item_id": "S-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 67,
+   "ts": "2026-02-15",
+   "item_id": "S-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-010, due Apr 16"
+  },
+  {
+   "event_id": 68,
+   "ts": "2026-02-16",
+   "item_id": "W-004",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-017, due Apr 17"
+  },
+  {
+   "event_id": 69,
+   "ts": "2026-03-01",
+   "item_id": "K-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-006"
+  },
+  {
+   "event_id": 70,
+   "ts": "2026-03-01",
+   "item_id": "W-005",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-012, due Apr 30"
+  },
+  {
+   "event_id": 71,
+   "ts": "2026-03-02",
+   "item_id": "K-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 72,
+   "ts": "2026-03-03",
+   "item_id": "K-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 73,
+   "ts": "2026-03-05",
+   "item_id": "W-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-007"
+  },
+  {
+   "event_id": 74,
+   "ts": "2026-03-05",
+   "item_id": "K-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-011, due May 04"
+  },
+  {
+   "event_id": 75,
+   "ts": "2026-03-06",
+   "item_id": "W-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 76,
+   "ts": "2026-03-07",
+   "item_id": "W-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 77,
+   "ts": "2026-03-10",
+   "item_id": "M-001",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-013, due May 09"
+  },
+  {
+   "event_id": 78,
+   "ts": "2026-03-12",
+   "item_id": "K-002",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-014, due May 11"
+  },
+  {
+   "event_id": 79,
+   "ts": "2026-03-20",
+   "item_id": "W-003",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-008"
+  },
+  {
+   "event_id": 80,
+   "ts": "2026-03-21",
+   "item_id": "W-003",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 81,
+   "ts": "2026-03-22",
+   "item_id": "W-003",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 82,
+   "ts": "2026-03-23",
+   "item_id": "W-009",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-022, due May 22"
+  },
+  {
+   "event_id": 83,
+   "ts": "2026-04-01",
+   "item_id": "C-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-009"
+  },
+  {
+   "event_id": 84,
+   "ts": "2026-04-02",
+   "item_id": "C-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 85,
+   "ts": "2026-04-02",
+   "item_id": "S-002",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-015, due Jun 01"
+  },
+  {
+   "event_id": 86,
+   "ts": "2026-04-03",
+   "item_id": "C-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 87,
+   "ts": "2026-04-05",
+   "item_id": "M-001",
+   "from_state": "on_loan",
+   "to_state": "needs_repair",
+   "detail": "returned by B-013, damaged"
+  },
+  {
+   "event_id": 88,
+   "ts": "2026-04-08",
+   "item_id": "M-001",
+   "from_state": "needs_repair",
+   "to_state": "needs_cleaning",
+   "detail": "repair done"
+  },
+  {
+   "event_id": 89,
+   "ts": "2026-04-09",
+   "item_id": "M-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 90,
+   "ts": "2026-04-10",
+   "item_id": "S-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-010"
+  },
+  {
+   "event_id": 91,
+   "ts": "2026-04-10",
+   "item_id": "M-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 92,
+   "ts": "2026-04-11",
+   "item_id": "S-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 93,
+   "ts": "2026-04-12",
+   "item_id": "S-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 94,
+   "ts": "2026-04-15",
+   "item_id": "K-002",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-014"
+  },
+  {
+   "event_id": 95,
+   "ts": "2026-04-15",
+   "item_id": "C-003",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-016, due Jun 14"
+  },
+  {
+   "event_id": 96,
+   "ts": "2026-04-16",
+   "item_id": "K-002",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 97,
+   "ts": "2026-04-17",
+   "item_id": "K-002",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 98,
+   "ts": "2026-04-20",
+   "item_id": "K-001",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-011"
+  },
+  {
+   "event_id": 99,
+   "ts": "2026-04-20",
+   "item_id": "W-002",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-018, due Jun 19"
+  },
+  {
+   "event_id": 100,
+   "ts": "2026-04-21",
+   "item_id": "K-001",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 101,
+   "ts": "2026-04-22",
+   "item_id": "K-001",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 102,
+   "ts": "2026-04-25",
+   "item_id": "W-005",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-012"
+  },
+  {
+   "event_id": 103,
+   "ts": "2026-04-26",
+   "item_id": "W-005",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 104,
+   "ts": "2026-04-27",
+   "item_id": "W-005",
+   "from_state": "needs_inspection",
+   "to_state": "ready",
+   "detail": "inspection passed"
+  },
+  {
+   "event_id": 105,
+   "ts": "2026-05-10",
+   "item_id": "K-002",
+   "from_state": "ready",
+   "to_state": "retired",
+   "detail": "retired: frame bent at the hinge"
+  },
+  {
+   "event_id": 106,
+   "ts": "2026-05-10",
+   "item_id": "S-002",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-015"
+  },
+  {
+   "event_id": 107,
+   "ts": "2026-05-11",
+   "item_id": "S-002",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 108,
+   "ts": "2026-05-12",
+   "item_id": "S-002",
+   "from_state": "needs_inspection",
+   "to_state": "needs_repair",
+   "detail": "inspection failed: left rear leg does not lock"
+  },
+  {
+   "event_id": 109,
+   "ts": "2026-05-20",
+   "item_id": "C-002",
+   "from_state": "ready",
+   "to_state": "on_loan",
+   "detail": "lent to B-019, due Jul 19"
+  },
+  {
+   "event_id": 110,
+   "ts": "2026-05-25",
+   "item_id": "C-003",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-016"
+  },
+  {
+   "event_id": 111,
+   "ts": "2026-05-26",
+   "item_id": "C-003",
+   "from_state": "needs_cleaning",
+   "to_state": "needs_inspection",
+   "detail": "all cleaning steps done"
+  },
+  {
+   "event_id": 112,
+   "ts": "2026-05-30",
+   "item_id": "W-002",
+   "from_state": "on_loan",
+   "to_state": "needs_cleaning",
+   "detail": "returned by B-018"
+  }
+ ]
+}

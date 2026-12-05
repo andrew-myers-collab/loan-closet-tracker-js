@@ -1,0 +1,313 @@
+[
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Jun 01, 2026\nwalker: 3 ready, 2 on loan, 1 waiting for cleaning\nwheelchair: 1 ready, 1 on loan, 1 waiting for inspection\nshower chair: 1 ready, 1 waiting for repair\ncrutches: 1 ready, 1 retired\ncommode: 1 ready\nOverdue: W-004 with B-017, 45 days. W-009 with B-022, 10 days.\nWaiting for cleaning: W-002 (2 of 4 steps done).\nWaiting for inspection: C-003.\nWaiting for repair: S-002.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status",
+   "--category",
+   "walker"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Jun 01, 2026\nwalker: 3 ready, 2 on loan, 1 waiting for cleaning\nOverdue: W-004 with B-017, 45 days. W-009 with B-022, 10 days.\nWaiting for cleaning: W-002 (2 of 4 steps done).\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status",
+   "--category",
+   "commode"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Jun 01, 2026\ncommode: 1 ready\nOverdue: none.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status",
+   "--category",
+   "sofa"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "'sofa' is not a known category. Known: walker, wheelchair, shower chair, crutches, commode. (CLO004)\n"
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 0,
+  "stdout": "W-004 with B-017: due Apr 17, 45 days overdue\nW-009 with B-022: due May 22, 10 days overdue\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "history",
+   "W-002"
+  ],
+  "code": 0,
+  "stdout": "Dec 01: added to the closet as walker\nDec 02: all cleaning steps done\nDec 03: inspection passed\nApr 20: lent to B-018, due Jun 19\nMay 30: returned by B-018\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "history",
+   "K-002"
+  ],
+  "code": 0,
+  "stdout": "Dec 01: added to the closet as crutches\nDec 02: all cleaning steps done\nDec 03: inspection passed\nMar 12: lent to B-014, due May 11\nApr 15: returned by B-014\nApr 16: all cleaning steps done\nApr 17: inspection passed\nMay 10: retired: frame bent at the hinge\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "history",
+   "S-002"
+  ],
+  "code": 0,
+  "stdout": "Dec 01: added to the closet as shower chair\nDec 02: all cleaning steps done\nDec 03: inspection passed\nApr 02: lent to B-015, due Jun 01\nMay 10: returned by B-015\nMay 11: all cleaning steps done\nMay 12: inspection failed: left rear leg does not lock\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "history",
+   "M-001"
+  ],
+  "code": 0,
+  "stdout": "Dec 01: added to the closet as commode\nDec 02: all cleaning steps done\nDec 03: inspection passed\nMar 10: lent to B-013, due May 09\nApr 05: returned by B-013, damaged\nApr 08: repair done\nApr 09: all cleaning steps done\nApr 10: inspection passed\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "history",
+   "NOPE"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "NOPE is not in the closet. (CLO004)\n"
+ },
+ {
+  "argv": [
+   "clean",
+   "W-002",
+   "--list"
+  ],
+  "code": 0,
+  "stdout": "[x] wipe frame and handles\n[x] wipe grips\n[ ] wipe feet and wheels\n[ ] dry\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "W-002",
+   "--borrower",
+   "B-030"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-002 is waiting for cleaning. (CLO001)\n"
+ },
+ {
+  "argv": [
+   "checkout",
+   "C-003",
+   "--borrower",
+   "B-030"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "C-003 is waiting for inspection. (CLO001)\n"
+ },
+ {
+  "argv": [
+   "checkout",
+   "S-002",
+   "--borrower",
+   "B-030"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "S-002 is waiting for repair. (CLO001)\n"
+ },
+ {
+  "argv": [
+   "checkout",
+   "K-002",
+   "--borrower",
+   "B-030"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "K-002 is retired. (CLO001)\n"
+ },
+ {
+  "argv": [
+   "checkout",
+   "W-001",
+   "--borrower",
+   "bad"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "A borrower code looks like B-017: one letter, an optional dash, then 3 to 6 digits. (CLO007)\n"
+ },
+ {
+  "argv": [
+   "checkout",
+   "NOPE",
+   "--borrower",
+   "B-030"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "NOPE is not in the closet. (CLO004)\n"
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-002",
+   "--pass"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-002 cannot be inspected yet: 2 of 4 cleaning steps are done. Still to do: wipe feet and wheels; dry. (CLO002)\n"
+ },
+ {
+  "argv": [
+   "inspect",
+   "C-003",
+   "--fail",
+   "--reason",
+   "brake slips"
+  ],
+  "code": 0,
+  "stdout": "C-003 failed inspection. It needs repair.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "W-001",
+   "--pass"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-001 is ready, so it cannot be inspected now. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "return",
+   "W-001"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-001 is not out on loan (it is ready). (CLO003)\n"
+ },
+ {
+  "argv": [
+   "retire",
+   "W-004",
+   "--reason",
+   "demo"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-004 is out on loan. Take it back first. (CLO005)\n"
+ },
+ {
+  "argv": [
+   "retire",
+   "K-002",
+   "--reason",
+   "demo"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "K-002 is already retired. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "clean",
+   "W-001",
+   "--done",
+   "dry"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-001 is ready, so no cleaning steps are due. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "clean",
+   "W-002",
+   "--done",
+   "polish"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "'polish' is not a cleaning step for walker. Valid steps: wipe frame and handles; wipe grips; wipe feet and wheels; dry. (CLO006)\n"
+ },
+ {
+  "argv": [
+   "repair",
+   "W-001",
+   "--done"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "W-001 is ready, so there is no repair to record. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "repair",
+   "S-002",
+   "--done"
+  ],
+  "code": 0,
+  "stdout": "Repair recorded. S-002 now needs inspection.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Jun 01, 2026\nwalker: 3 ready, 2 on loan, 1 waiting for cleaning\nwheelchair: 1 ready, 1 on loan, 1 waiting for repair\nshower chair: 1 ready, 1 waiting for inspection\ncrutches: 1 ready, 1 retired\ncommode: 1 ready\nOverdue: W-004 with B-017, 45 days. W-009 with B-022, 10 days.\nWaiting for cleaning: W-002 (2 of 4 steps done).\nWaiting for inspection: S-002.\nWaiting for repair: C-003.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "export",
+   "--out",
+   "out_plain"
+  ],
+  "code": 0,
+  "stdout": "Wrote items.csv, loans.csv and events.csv to out_plain.\n",
+  "stderr": "",
+  "files": {
+   "events.csv": "event_id,ts,item_id,from_state,to_state,detail\n1,2025-12-01,W-001,,needs_cleaning,added to the closet as walker\n2,2025-12-01,W-002,,needs_cleaning,added to the closet as walker\n3,2025-12-01,W-003,,needs_cleaning,added to the closet as walker\n4,2025-12-01,W-004,,needs_cleaning,added to the closet as walker\n5,2025-12-01,W-005,,needs_cleaning,added to the closet as walker\n6,2025-12-01,W-009,,needs_cleaning,added to the closet as walker\n7,2025-12-01,C-001,,needs_cleaning,added to the closet as wheelchair\n8,2025-12-01,C-002,,needs_cleaning,added to the closet as wheelchair\n9,2025-12-01,C-003,,needs_cleaning,added to the closet as wheelchair\n10,2025-12-01,S-001,,needs_cleaning,added to the closet as shower chair\n11,2025-12-01,S-002,,needs_cleaning,added to the closet as shower chair\n12,2025-12-01,K-001,,needs_cleaning,added to the closet as crutches\n13,2025-12-01,K-002,,needs_cleaning,added to the closet as crutches\n14,2025-12-01,M-001,,needs_cleaning,added to the closet as commode\n15,2025-12-02,W-001,needs_cleaning,needs_inspection,all cleaning steps done\n16,2025-12-02,W-002,needs_cleaning,needs_inspection,all cleaning steps done\n17,2025-12-02,W-003,needs_cleaning,needs_inspection,all cleaning steps done\n18,2025-12-02,W-004,needs_cleaning,needs_inspection,all cleaning steps done\n19,2025-12-02,W-005,needs_cleaning,needs_inspection,all cleaning steps done\n20,2025-12-02,W-009,needs_cleaning,needs_inspection,all cleaning steps done\n21,2025-12-02,C-001,needs_cleaning,needs_inspection,all cleaning steps done\n22,2025-12-02,C-002,needs_cleaning,needs_inspection,all cleaning steps done\n23,2025-12-02,C-003,needs_cleaning,needs_inspection,all cleaning steps done\n24,2025-12-02,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n25,2025-12-02,S-002,needs_cleaning,needs_inspection,all cleaning steps done\n26,2025-12-02,K-001,needs_cleaning,needs_inspection,all cleaning steps done\n27,2025-12-02,K-002,needs_cleaning,needs_inspection,all cleaning steps done\n28,2025-12-02,M-001,needs_cleaning,needs_inspection,all cleaning steps done\n29,2025-12-03,W-001,needs_inspection,ready,inspection passed\n30,2025-12-03,W-002,needs_inspection,ready,inspection passed\n31,2025-12-03,W-003,needs_inspection,ready,inspection passed\n32,2025-12-03,W-004,needs_inspection,ready,inspection passed\n33,2025-12-03,W-005,needs_inspection,ready,inspection passed\n34,2025-12-03,W-009,needs_inspection,ready,inspection passed\n35,2025-12-03,C-001,needs_inspection,ready,inspection passed\n36,2025-12-03,C-002,needs_inspection,ready,inspection passed\n37,2025-12-03,C-003,needs_inspection,ready,inspection passed\n38,2025-12-03,S-001,needs_inspection,ready,inspection passed\n39,2025-12-03,S-002,needs_inspection,ready,inspection passed\n40,2025-12-03,K-001,needs_inspection,ready,inspection passed\n41,2025-12-03,K-002,needs_inspection,ready,inspection passed\n42,2025-12-03,M-001,needs_inspection,ready,inspection passed\n43,2025-12-05,W-001,ready,on_loan,\"lent to (borrower), due Feb 03\"\n44,2025-12-10,W-003,ready,on_loan,\"lent to (borrower), due Feb 08\"\n45,2025-12-12,W-005,ready,on_loan,\"lent to (borrower), due Feb 10\"\n46,2025-12-15,C-001,ready,on_loan,\"lent to (borrower), due Feb 13\"\n47,2025-12-30,W-001,on_loan,needs_cleaning,returned by (borrower)\n48,2025-12-31,W-001,needs_cleaning,needs_inspection,all cleaning steps done\n49,2026-01-01,W-001,needs_inspection,ready,inspection passed\n50,2026-01-05,S-001,ready,on_loan,\"lent to (borrower), due Mar 06\"\n51,2026-01-08,K-001,ready,on_loan,\"lent to (borrower), due Mar 09\"\n52,2026-01-12,W-001,ready,on_loan,\"lent to (borrower), due Mar 13\"\n53,2026-01-20,W-003,on_loan,needs_cleaning,returned by (borrower)\n54,2026-01-21,W-003,needs_cleaning,needs_inspection,all cleaning steps done\n55,2026-01-22,W-003,needs_inspection,ready,inspection passed\n56,2026-01-25,C-001,on_loan,needs_cleaning,returned by (borrower)\n57,2026-01-26,C-001,needs_cleaning,needs_inspection,all cleaning steps done\n58,2026-01-27,C-001,needs_inspection,ready,inspection passed\n59,2026-02-01,W-005,on_loan,needs_cleaning,returned by (borrower)\n60,2026-02-01,W-003,ready,on_loan,\"lent to (borrower), due Apr 02\"\n61,2026-02-02,W-005,needs_cleaning,needs_inspection,all cleaning steps done\n62,2026-02-03,W-005,needs_inspection,ready,inspection passed\n63,2026-02-10,S-001,on_loan,needs_cleaning,returned by (borrower)\n64,2026-02-10,C-001,ready,on_loan,\"lent to (borrower), due Apr 11\"\n65,2026-02-11,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n66,2026-02-12,S-001,needs_inspection,ready,inspection passed\n67,2026-02-15,S-001,ready,on_loan,\"lent to (borrower), due Apr 16\"\n68,2026-02-16,W-004,ready,on_loan,\"lent to (borrower), due Apr 17\"\n69,2026-03-01,K-001,on_loan,needs_cleaning,returned by (borrower)\n70,2026-03-01,W-005,ready,on_loan,\"lent to (borrower), due Apr 30\"\n71,2026-03-02,K-001,needs_cleaning,needs_inspection,all cleaning steps done\n72,2026-03-03,K-001,needs_inspection,ready,inspection passed\n73,2026-03-05,W-001,on_loan,needs_cleaning,returned by (borrower)\n74,2026-03-05,K-001,ready,on_loan,\"lent to (borrower), due May 04\"\n75,2026-03-06,W-001,needs_cleaning,needs_inspection,all cleaning steps done\n76,2026-03-07,W-001,needs_inspection,ready,inspection passed\n77,2026-03-10,M-001,ready,on_loan,\"lent to (borrower), due May 09\"\n78,2026-03-12,K-002,ready,on_loan,\"lent to (borrower), due May 11\"\n79,2026-03-20,W-003,on_loan,needs_cleaning,returned by (borrower)\n80,2026-03-21,W-003,needs_cleaning,needs_inspection,all cleaning steps done\n81,2026-03-22,W-003,needs_inspection,ready,inspection passed\n82,2026-03-23,W-009,ready,on_loan,\"lent to (borrower), due May 22\"\n83,2026-04-01,C-001,on_loan,needs_cleaning,returned by (borrower)\n84,2026-04-02,C-001,needs_cleaning,needs_inspection,all cleaning steps done\n85,2026-04-02,S-002,ready,on_loan,\"lent to (borrower), due Jun 01\"\n86,2026-04-03,C-001,needs_inspection,ready,inspection passed\n87,2026-04-05,M-001,on_loan,needs_repair,\"returned by (borrower), damaged\"\n88,2026-04-08,M-001,needs_repair,needs_cleaning,repair done\n89,2026-04-09,M-001,needs_cleaning,needs_inspection,all cleaning steps done\n90,2026-04-10,S-001,on_loan,needs_cleaning,returned by (borrower)\n91,2026-04-10,M-001,needs_inspection,ready,inspection passed\n92,2026-04-11,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n93,2026-04-12,S-001,needs_inspection,ready,inspection passed\n94,2026-04-15,K-002,on_loan,needs_cleaning,returned by (borrower)\n95,2026-04-15,C-003,ready,on_loan,\"lent to (borrower), due Jun 14\"\n96,2026-04-16,K-002,needs_cleaning,needs_inspection,all cleaning steps done\n97,2026-04-17,K-002,needs_inspection,ready,inspection passed\n98,2026-04-20,K-001,on_loan,needs_cleaning,returned by (borrower)\n99,2026-04-20,W-002,ready,on_loan,\"lent to (borrower), due Jun 19\"\n100,2026-04-21,K-001,needs_cleaning,needs_inspection,all cleaning steps done\n101,2026-04-22,K-001,needs_inspection,ready,inspection passed\n102,2026-04-25,W-005,on_loan,needs_cleaning,returned by (borrower)\n103,2026-04-26,W-005,needs_cleaning,needs_inspection,all cleaning steps done\n104,2026-04-27,W-005,needs_inspection,ready,inspection passed\n105,2026-05-10,K-002,ready,retired,retired: frame bent at the hinge\n106,2026-05-10,S-002,on_loan,needs_cleaning,returned by (borrower)\n107,2026-05-11,S-002,needs_cleaning,needs_inspection,all cleaning steps done\n108,2026-05-12,S-002,needs_inspection,needs_repair,inspection failed: left rear leg does not lock\n109,2026-05-20,C-002,ready,on_loan,\"lent to (borrower), due Jul 19\"\n110,2026-05-25,C-003,on_loan,needs_cleaning,returned by (borrower)\n111,2026-05-26,C-003,needs_cleaning,needs_inspection,all cleaning steps done\n112,2026-05-30,W-002,on_loan,needs_cleaning,returned by (borrower)\n113,2026-06-01,C-003,needs_inspection,needs_repair,inspection failed: brake slips\n114,2026-06-01,S-002,needs_repair,needs_cleaning,repair done\n115,2026-06-01,S-002,needs_cleaning,needs_inspection,all cleaning steps done\n",
+   "items.csv": "item_id,category,note,state\nC-001,wheelchair,,ready\nC-002,wheelchair,,on_loan\nC-003,wheelchair,,needs_repair\nK-001,crutches,,ready\nK-002,crutches,,retired\nM-001,commode,,ready\nS-001,shower chair,,ready\nS-002,shower chair,,needs_inspection\nW-001,walker,,ready\nW-002,walker,,needs_cleaning\nW-003,walker,,ready\nW-004,walker,,on_loan\nW-005,walker,,ready\nW-009,walker,,on_loan\n",
+   "loans.csv": "loan_id,item_id,out_date,due_date,back_date\n1,W-001,2025-12-05,2026-02-03,2025-12-30\n2,W-003,2025-12-10,2026-02-08,2026-01-20\n3,W-005,2025-12-12,2026-02-10,2026-02-01\n4,C-001,2025-12-15,2026-02-13,2026-01-25\n5,S-001,2026-01-05,2026-03-06,2026-02-10\n6,K-001,2026-01-08,2026-03-09,2026-03-01\n7,W-001,2026-01-12,2026-03-13,2026-03-05\n8,W-003,2026-02-01,2026-04-02,2026-03-20\n9,C-001,2026-02-10,2026-04-11,2026-04-01\n10,S-001,2026-02-15,2026-04-16,2026-04-10\n11,W-004,2026-02-16,2026-04-17,\n12,W-005,2026-03-01,2026-04-30,2026-04-25\n13,K-001,2026-03-05,2026-05-04,2026-04-20\n14,M-001,2026-03-10,2026-05-09,2026-04-05\n15,K-002,2026-03-12,2026-05-11,2026-04-15\n16,W-009,2026-03-23,2026-05-22,\n17,S-002,2026-04-02,2026-06-01,2026-05-10\n18,C-003,2026-04-15,2026-06-14,2026-05-25\n19,W-002,2026-04-20,2026-06-19,2026-05-30\n20,C-002,2026-05-20,2026-07-19,\n"
+  }
+ },
+ {
+  "argv": [
+   "export",
+   "--out",
+   "out_full",
+   "--with-borrowers"
+  ],
+  "code": 0,
+  "stdout": "Wrote items.csv, loans.csv and events.csv to out_full.\n",
+  "stderr": "",
+  "files": {
+   "events.csv": "event_id,ts,item_id,from_state,to_state,detail\n1,2025-12-01,W-001,,needs_cleaning,added to the closet as walker\n2,2025-12-01,W-002,,needs_cleaning,added to the closet as walker\n3,2025-12-01,W-003,,needs_cleaning,added to the closet as walker\n4,2025-12-01,W-004,,needs_cleaning,added to the closet as walker\n5,2025-12-01,W-005,,needs_cleaning,added to the closet as walker\n6,2025-12-01,W-009,,needs_cleaning,added to the closet as walker\n7,2025-12-01,C-001,,needs_cleaning,added to the closet as wheelchair\n8,2025-12-01,C-002,,needs_cleaning,added to the closet as wheelchair\n9,2025-12-01,C-003,,needs_cleaning,added to the closet as wheelchair\n10,2025-12-01,S-001,,needs_cleaning,added to the closet as shower chair\n11,2025-12-01,S-002,,needs_cleaning,added to the closet as shower chair\n12,2025-12-01,K-001,,needs_cleaning,added to the closet as crutches\n13,2025-12-01,K-002,,needs_cleaning,added to the closet as crutches\n14,2025-12-01,M-001,,needs_cleaning,added to the closet as commode\n15,2025-12-02,W-001,needs_cleaning,needs_inspection,all cleaning steps done\n16,2025-12-02,W-002,needs_cleaning,needs_inspection,all cleaning steps done\n17,2025-12-02,W-003,needs_cleaning,needs_inspection,all cleaning steps done\n18,2025-12-02,W-004,needs_cleaning,needs_inspection,all cleaning steps done\n19,2025-12-02,W-005,needs_cleaning,needs_inspection,all cleaning steps done\n20,2025-12-02,W-009,needs_cleaning,needs_inspection,all cleaning steps done\n21,2025-12-02,C-001,needs_cleaning,needs_inspection,all cleaning steps done\n22,2025-12-02,C-002,needs_cleaning,needs_inspection,all cleaning steps done\n23,2025-12-02,C-003,needs_cleaning,needs_inspection,all cleaning steps done\n24,2025-12-02,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n25,2025-12-02,S-002,needs_cleaning,needs_inspection,all cleaning steps done\n26,2025-12-02,K-001,needs_cleaning,needs_inspection,all cleaning steps done\n27,2025-12-02,K-002,needs_cleaning,needs_inspection,all cleaning steps done\n28,2025-12-02,M-001,needs_cleaning,needs_inspection,all cleaning steps done\n29,2025-12-03,W-001,needs_inspection,ready,inspection passed\n30,2025-12-03,W-002,needs_inspection,ready,inspection passed\n31,2025-12-03,W-003,needs_inspection,ready,inspection passed\n32,2025-12-03,W-004,needs_inspection,ready,inspection passed\n33,2025-12-03,W-005,needs_inspection,ready,inspection passed\n34,2025-12-03,W-009,needs_inspection,ready,inspection passed\n35,2025-12-03,C-001,needs_inspection,ready,inspection passed\n36,2025-12-03,C-002,needs_inspection,ready,inspection passed\n37,2025-12-03,C-003,needs_inspection,ready,inspection passed\n38,2025-12-03,S-001,needs_inspection,ready,inspection passed\n39,2025-12-03,S-002,needs_inspection,ready,inspection passed\n40,2025-12-03,K-001,needs_inspection,ready,inspection passed\n41,2025-12-03,K-002,needs_inspection,ready,inspection passed\n42,2025-12-03,M-001,needs_inspection,ready,inspection passed\n43,2025-12-05,W-001,ready,on_loan,\"lent to B-001, due Feb 03\"\n44,2025-12-10,W-003,ready,on_loan,\"lent to B-002, due Feb 08\"\n45,2025-12-12,W-005,ready,on_loan,\"lent to B-003, due Feb 10\"\n46,2025-12-15,C-001,ready,on_loan,\"lent to B-004, due Feb 13\"\n47,2025-12-30,W-001,on_loan,needs_cleaning,returned by B-001\n48,2025-12-31,W-001,needs_cleaning,needs_inspection,all cleaning steps done\n49,2026-01-01,W-001,needs_inspection,ready,inspection passed\n50,2026-01-05,S-001,ready,on_loan,\"lent to B-005, due Mar 06\"\n51,2026-01-08,K-001,ready,on_loan,\"lent to B-006, due Mar 09\"\n52,2026-01-12,W-001,ready,on_loan,\"lent to B-007, due Mar 13\"\n53,2026-01-20,W-003,on_loan,needs_cleaning,returned by B-002\n54,2026-01-21,W-003,needs_cleaning,needs_inspection,all cleaning steps done\n55,2026-01-22,W-003,needs_inspection,ready,inspection passed\n56,2026-01-25,C-001,on_loan,needs_cleaning,returned by B-004\n57,2026-01-26,C-001,needs_cleaning,needs_inspection,all cleaning steps done\n58,2026-01-27,C-001,needs_inspection,ready,inspection passed\n59,2026-02-01,W-005,on_loan,needs_cleaning,returned by B-003\n60,2026-02-01,W-003,ready,on_loan,\"lent to B-008, due Apr 02\"\n61,2026-02-02,W-005,needs_cleaning,needs_inspection,all cleaning steps done\n62,2026-02-03,W-005,needs_inspection,ready,inspection passed\n63,2026-02-10,S-001,on_loan,needs_cleaning,returned by B-005\n64,2026-02-10,C-001,ready,on_loan,\"lent to B-009, due Apr 11\"\n65,2026-02-11,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n66,2026-02-12,S-001,needs_inspection,ready,inspection passed\n67,2026-02-15,S-001,ready,on_loan,\"lent to B-010, due Apr 16\"\n68,2026-02-16,W-004,ready,on_loan,\"lent to B-017, due Apr 17\"\n69,2026-03-01,K-001,on_loan,needs_cleaning,returned by B-006\n70,2026-03-01,W-005,ready,on_loan,\"lent to B-012, due Apr 30\"\n71,2026-03-02,K-001,needs_cleaning,needs_inspection,all cleaning steps done\n72,2026-03-03,K-001,needs_inspection,ready,inspection passed\n73,2026-03-05,W-001,on_loan,needs_cleaning,returned by B-007\n74,2026-03-05,K-001,ready,on_loan,\"lent to B-011, due May 04\"\n75,2026-03-06,W-001,needs_cleaning,needs_inspection,all cleaning steps done\n76,2026-03-07,W-001,needs_inspection,ready,inspection passed\n77,2026-03-10,M-001,ready,on_loan,\"lent to B-013, due May 09\"\n78,2026-03-12,K-002,ready,on_loan,\"lent to B-014, due May 11\"\n79,2026-03-20,W-003,on_loan,needs_cleaning,returned by B-008\n80,2026-03-21,W-003,needs_cleaning,needs_inspection,all cleaning steps done\n81,2026-03-22,W-003,needs_inspection,ready,inspection passed\n82,2026-03-23,W-009,ready,on_loan,\"lent to B-022, due May 22\"\n83,2026-04-01,C-001,on_loan,needs_cleaning,returned by B-009\n84,2026-04-02,C-001,needs_cleaning,needs_inspection,all cleaning steps done\n85,2026-04-02,S-002,ready,on_loan,\"lent to B-015, due Jun 01\"\n86,2026-04-03,C-001,needs_inspection,ready,inspection passed\n87,2026-04-05,M-001,on_loan,needs_repair,\"returned by B-013, damaged\"\n88,2026-04-08,M-001,needs_repair,needs_cleaning,repair done\n89,2026-04-09,M-001,needs_cleaning,needs_inspection,all cleaning steps done\n90,2026-04-10,S-001,on_loan,needs_cleaning,returned by B-010\n91,2026-04-10,M-001,needs_inspection,ready,inspection passed\n92,2026-04-11,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n93,2026-04-12,S-001,needs_inspection,ready,inspection passed\n94,2026-04-15,K-002,on_loan,needs_cleaning,returned by B-014\n95,2026-04-15,C-003,ready,on_loan,\"lent to B-016, due Jun 14\"\n96,2026-04-16,K-002,needs_cleaning,needs_inspection,all cleaning steps done\n97,2026-04-17,K-002,needs_inspection,ready,inspection passed\n98,2026-04-20,K-001,on_loan,needs_cleaning,returned by B-011\n99,2026-04-20,W-002,ready,on_loan,\"lent to B-018, due Jun 19\"\n100,2026-04-21,K-001,needs_cleaning,needs_inspection,all cleaning steps done\n101,2026-04-22,K-001,needs_inspection,ready,inspection passed\n102,2026-04-25,W-005,on_loan,needs_cleaning,returned by B-012\n103,2026-04-26,W-005,needs_cleaning,needs_inspection,all cleaning steps done\n104,2026-04-27,W-005,needs_inspection,ready,inspection passed\n105,2026-05-10,K-002,ready,retired,retired: frame bent at the hinge\n106,2026-05-10,S-002,on_loan,needs_cleaning,returned by B-015\n107,2026-05-11,S-002,needs_cleaning,needs_inspection,all cleaning steps done\n108,2026-05-12,S-002,needs_inspection,needs_repair,inspection failed: left rear leg does not lock\n109,2026-05-20,C-002,ready,on_loan,\"lent to B-019, due Jul 19\"\n110,2026-05-25,C-003,on_loan,needs_cleaning,returned by B-016\n111,2026-05-26,C-003,needs_cleaning,needs_inspection,all cleaning steps done\n112,2026-05-30,W-002,on_loan,needs_cleaning,returned by B-018\n113,2026-06-01,C-003,needs_inspection,needs_repair,inspection failed: brake slips\n114,2026-06-01,S-002,needs_repair,needs_cleaning,repair done\n115,2026-06-01,S-002,needs_cleaning,needs_inspection,all cleaning steps done\n",
+   "items.csv": "item_id,category,note,state\nC-001,wheelchair,,ready\nC-002,wheelchair,,on_loan\nC-003,wheelchair,,needs_repair\nK-001,crutches,,ready\nK-002,crutches,,retired\nM-001,commode,,ready\nS-001,shower chair,,ready\nS-002,shower chair,,needs_inspection\nW-001,walker,,ready\nW-002,walker,,needs_cleaning\nW-003,walker,,ready\nW-004,walker,,on_loan\nW-005,walker,,ready\nW-009,walker,,on_loan\n",
+   "loans.csv": "loan_id,item_id,borrower,out_date,due_date,back_date\n1,W-001,B-001,2025-12-05,2026-02-03,2025-12-30\n2,W-003,B-002,2025-12-10,2026-02-08,2026-01-20\n3,W-005,B-003,2025-12-12,2026-02-10,2026-02-01\n4,C-001,B-004,2025-12-15,2026-02-13,2026-01-25\n5,S-001,B-005,2026-01-05,2026-03-06,2026-02-10\n6,K-001,B-006,2026-01-08,2026-03-09,2026-03-01\n7,W-001,B-007,2026-01-12,2026-03-13,2026-03-05\n8,W-003,B-008,2026-02-01,2026-04-02,2026-03-20\n9,C-001,B-009,2026-02-10,2026-04-11,2026-04-01\n10,S-001,B-010,2026-02-15,2026-04-16,2026-04-10\n11,W-004,B-017,2026-02-16,2026-04-17,\n12,W-005,B-012,2026-03-01,2026-04-30,2026-04-25\n13,K-001,B-011,2026-03-05,2026-05-04,2026-04-20\n14,M-001,B-013,2026-03-10,2026-05-09,2026-04-05\n15,K-002,B-014,2026-03-12,2026-05-11,2026-04-15\n16,W-009,B-022,2026-03-23,2026-05-22,\n17,S-002,B-015,2026-04-02,2026-06-01,2026-05-10\n18,C-003,B-016,2026-04-15,2026-06-14,2026-05-25\n19,W-002,B-018,2026-04-20,2026-06-19,2026-05-30\n20,C-002,B-019,2026-05-20,2026-07-19,\n"
+  }
+ }
+]

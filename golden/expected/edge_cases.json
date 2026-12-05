@@ -1,0 +1,314 @@
+[
+ {
+  "argv": [
+   "init"
+  ],
+  "code": 0,
+  "stdout": "Closet file ready: t.db\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 0,
+  "stdout": "Nothing is overdue.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 02, 2026\nOverdue: none.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "add",
+   "S-001",
+   "--category",
+   "shower chair"
+  ],
+  "code": 0,
+  "stdout": "Added S-001 (shower chair). It needs cleaning and inspection before it can go out.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "add",
+   "S-001",
+   "--category",
+   "shower chair"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "S-001 is already in the closet. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "add",
+   "X-001",
+   "--category",
+   "sofa"
+  ],
+  "code": 2,
+  "stdout": "",
+  "stderr": "'sofa' is not a known category. Known: walker, wheelchair, shower chair, crutches, commode. (CLO004)\n"
+ },
+ {
+  "argv": [
+   "clean",
+   "S-001",
+   "--done",
+   "WIPE SEAT AND BACK, wipe seat and back,,wipe legs and feet"
+  ],
+  "code": 0,
+  "stdout": "Recorded 2 new steps. 2 of 4 steps done.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "S-001",
+   "--list"
+  ],
+  "code": 0,
+  "stdout": "[x] wipe seat and back\n[x] wipe legs and feet\n[ ] wipe handles\n[ ] dry\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "S-001",
+   "--pass"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "S-001 cannot be inspected yet: 2 of 4 cleaning steps are done. Still to do: wipe handles; dry. (CLO002)\n"
+ },
+ {
+  "argv": [
+   "clean",
+   "S-001",
+   "--done",
+   "wipe handles,dry"
+  ],
+  "code": 0,
+  "stdout": "Recorded 2 new steps. 4 of 4 steps done.\nAll cleaning steps are done. S-001 now needs inspection.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "S-001",
+   "--done",
+   "dry"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "S-001 is waiting for inspection, so no cleaning steps are due. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "inspect",
+   "S-001",
+   "--fail",
+   "--reason",
+   "  seat cracked  "
+  ],
+  "code": 0,
+  "stdout": "S-001 failed inspection. It needs repair.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "S-001",
+   "--borrower",
+   "B-100"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "S-001 is waiting for repair. (CLO001)\n"
+ },
+ {
+  "argv": [
+   "repair",
+   "S-001",
+   "--done"
+  ],
+  "code": 0,
+  "stdout": "Repair recorded. S-001 now needs inspection.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 02, 2026\nshower chair: 1 waiting for inspection\nOverdue: none.\nWaiting for inspection: S-001.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "S-001",
+   "--pass"
+  ],
+  "code": 0,
+  "stdout": "S-001 passed inspection and is ready to lend.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "checkout",
+   "S-001",
+   "--borrower",
+   "B100",
+   "--days",
+   "1"
+  ],
+  "code": 0,
+  "stdout": "S-001 is lent to B100, due Mar 05.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 0,
+  "stdout": "Nothing is overdue.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 0,
+  "stdout": "S-001 with B100: due Mar 05, 1 day overdue\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "overdue"
+  ],
+  "code": 0,
+  "stdout": "S-001 with B100: due Mar 05, 2 days overdue\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "return",
+   "S-001",
+   "--condition",
+   "damaged"
+  ],
+  "code": 0,
+  "stdout": "S-001 is back. It needs repair, then cleaning.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 07, 2026\nshower chair: 1 waiting for repair\nOverdue: none.\nWaiting for repair: S-001.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "repair",
+   "S-001",
+   "--done"
+  ],
+  "code": 0,
+  "stdout": "Repair recorded. S-001 now needs cleaning.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "S-001",
+   "--list"
+  ],
+  "code": 0,
+  "stdout": "[ ] wipe seat and back\n[ ] wipe legs and feet\n[ ] wipe handles\n[ ] dry\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "clean",
+   "S-001",
+   "--done",
+   "wipe seat and back,wipe legs and feet,wipe handles,dry"
+  ],
+  "code": 0,
+  "stdout": "Recorded 4 new steps. 4 of 4 steps done.\nAll cleaning steps are done. S-001 now needs inspection.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "inspect",
+   "S-001",
+   "--pass"
+  ],
+  "code": 0,
+  "stdout": "S-001 passed inspection and is ready to lend.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "retire",
+   "S-001",
+   "--reason",
+   "  worn out "
+  ],
+  "code": 0,
+  "stdout": "S-001 is retired.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "retire",
+   "S-001",
+   "--reason",
+   "again"
+  ],
+  "code": 1,
+  "stdout": "",
+  "stderr": "S-001 is already retired. (CLO008)\n"
+ },
+ {
+  "argv": [
+   "history",
+   "S-001"
+  ],
+  "code": 0,
+  "stdout": "Mar 02: added to the closet as shower chair\nMar 02: all cleaning steps done\nMar 02: inspection failed: seat cracked\nMar 02: repair done\nMar 02: all cleaning steps done\nMar 03: inspection passed\nMar 04: lent to B100, due Mar 05\nMar 07: returned by B100, damaged\nMar 08: repair done\nMar 08: all cleaning steps done\nMar 09: inspection passed\nMar 10: retired: worn out\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "status"
+  ],
+  "code": 0,
+  "stdout": "Loan closet, today Mar 10, 2026\nshower chair: 1 retired\nOverdue: none.\n",
+  "stderr": ""
+ },
+ {
+  "argv": [
+   "export",
+   "--out",
+   "exp"
+  ],
+  "code": 0,
+  "stdout": "Wrote items.csv, loans.csv and events.csv to exp.\n",
+  "stderr": "",
+  "files": {
+   "events.csv": "event_id,ts,item_id,from_state,to_state,detail\n1,2026-03-02,S-001,,needs_cleaning,added to the closet as shower chair\n2,2026-03-02,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n3,2026-03-02,S-001,needs_inspection,needs_repair,inspection failed: seat cracked\n4,2026-03-02,S-001,needs_repair,needs_cleaning,repair done\n5,2026-03-02,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n6,2026-03-03,S-001,needs_inspection,ready,inspection passed\n7,2026-03-04,S-001,ready,on_loan,\"lent to (borrower), due Mar 05\"\n8,2026-03-07,S-001,on_loan,needs_repair,\"returned by (borrower), damaged\"\n9,2026-03-08,S-001,needs_repair,needs_cleaning,repair done\n10,2026-03-08,S-001,needs_cleaning,needs_inspection,all cleaning steps done\n11,2026-03-09,S-001,needs_inspection,ready,inspection passed\n12,2026-03-10,S-001,ready,retired,retired: worn out\n",
+   "items.csv": "item_id,category,note,state\nS-001,shower chair,,retired\n",
+   "loans.csv": "loan_id,item_id,out_date,due_date,back_date\n1,S-001,2026-03-04,2026-03-05,2026-03-07\n"
+  }
+ }
+]
