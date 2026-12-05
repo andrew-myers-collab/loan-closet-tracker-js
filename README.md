@@ -1,5 +1,7 @@
 # loan-closet-tracker-js
 
+[![ci](https://github.com/andrew-myers-collab/loan-closet-tracker-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/loan-closet-tracker-js/actions/workflows/ci.yml)
+
 A volunteer loan closet lends walkers, wheelchairs, and shower chairs. When a paper log is the only control, an item can go to the next person without cleaning or a check. This tool records each loan and return. It does not let an item go out again until the cleaning and inspection steps for that return are recorded. This is the JavaScript port of `loan-closet-tracker` (Python). It uses Node 22 and no npm packages, and keeps everything in one local JSON file. It gives the same rules, messages, rule IDs, and exit codes as the original.
 
 ## Quick start
